@@ -1,0 +1,5 @@
+proton-security-backup-reminder
+proton-security-backup-reminder.exe
+*.zip.age
+*.sha256
+.DS_Store
